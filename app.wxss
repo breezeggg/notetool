@@ -1,0 +1,413 @@
+page {
+    min-height: 100%;
+    background: #faf2ea;
+    color: #3f372e;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+button {
+    border-radius: 20rpx;
+}
+
+/* ---------- 布局骨架：左侧导航 + 右侧内容 ---------- */
+.layout {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+    background: #faf2ea;
+    overflow: hidden;
+}
+
+.layout-main {
+    flex: 1;
+    height: 100vh;
+    min-width: 0;
+}
+
+.scroll {
+    height: 100%;
+}
+
+.page-inner {
+    box-sizing: border-box;
+    padding: 20rpx 26rpx 80rpx 22rpx;
+}
+
+/* ---------- 页头 ---------- */
+.hero {
+    display: flex;
+    flex-direction: column;
+    padding: 16rpx 4rpx 28rpx;
+}
+
+.hero-date {
+    color: #a8968a;
+    font-size: 22rpx;
+    letter-spacing: 2rpx;
+}
+
+.hero-title {
+    margin-top: 10rpx;
+    font-size: 46rpx;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.hero-sub {
+    margin-top: 8rpx;
+    color: #a8968a;
+    font-size: 24rpx;
+    line-height: 1.5;
+}
+
+/* ---------- 卡片 ---------- */
+.card {
+    box-sizing: border-box;
+    margin-bottom: 24rpx;
+    padding: 32rpx 30rpx;
+    border-radius: 36rpx;
+    background: #ffffff;
+    box-shadow: 0 12rpx 30rpx rgba(176, 130, 98, 0.11);
+}
+
+.card-flat {
+    box-shadow: none;
+    border: 2rpx solid #f6e9de;
+}
+
+.sec-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 20rpx;
+}
+
+.sec-title {
+    font-size: 30rpx;
+    font-weight: 600;
+}
+
+.sec-sub {
+    color: #b6a496;
+    font-size: 22rpx;
+}
+
+/* ---------- 页头：标题 + 右侧日历按钮 ---------- */
+.hero-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.hero-row .hero {
+    flex: 1;
+    min-width: 0;
+}
+
+/* ---------- 小部件：页头右侧日历按钮（时间轴 / 回望共用） ---------- */
+.cal-btn {
+    display: flex;
+    width: 92rpx;
+    margin-top: 22rpx;
+    padding: 14rpx 0;
+    align-items: center;
+    border-radius: 20rpx;
+    background: #ffffff;
+    box-shadow: 0 4rpx 14rpx rgba(184, 140, 108, 0.05);
+    flex-direction: column;
+}
+
+.cal-btn-hover {
+    background: #fdf3ec;
+}
+
+.cal-glyph {
+    position: relative;
+    width: 38rpx;
+    height: 38rpx;
+    border: 2rpx solid #a8968a;
+    border-radius: 8rpx;
+}
+
+.cal-ring {
+    position: absolute;
+    top: -7rpx;
+    width: 3rpx;
+    height: 11rpx;
+    border-radius: 2rpx;
+    background: #a8968a;
+}
+
+.cal-ring-l {
+    left: 9rpx;
+}
+
+.cal-ring-r {
+    right: 9rpx;
+}
+
+.cal-bar {
+    position: absolute;
+    left: 3rpx;
+    right: 3rpx;
+    top: 11rpx;
+    height: 2rpx;
+    background: #a8968a;
+    opacity: 0.55;
+}
+
+.cal-text {
+    margin-top: 8rpx;
+    color: #a8968a;
+    font-size: 18rpx;
+}
+
+/* ---------- 小部件：页头右侧日历按钮 ---------- */
+
+/* ---------- 指标 ---------- */
+.metric-row {
+    display: flex;
+    align-items: flex-end;
+}
+
+.metric {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+.metric-value {
+    font-size: 52rpx;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.metric-unit {
+    margin-left: 6rpx;
+    color: #b6a496;
+    font-size: 22rpx;
+}
+
+.metric-label {
+    margin-top: 8rpx;
+    color: #a8968a;
+    font-size: 22rpx;
+}
+
+.accent {
+    color: #ef7647;
+}
+
+/* ---------- 进度条 ---------- */
+.progress {
+    height: 12rpx;
+    margin-top: 24rpx;
+    border-radius: 999rpx;
+    background: #f9eee4;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    border-radius: 999rpx;
+    background: linear-gradient(90deg, #ff9a76, #f7c873);
+    transition: width 0.25s ease;
+}
+
+.progress-bar-success {
+    background: #6cbf88;
+}
+
+/* ---------- 表单 ---------- */
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-top: 8rpx;
+}
+
+.input {
+    flex: 1;
+    height: 84rpx;
+    padding: 0 26rpx;
+    border-radius: 22rpx;
+    background: #fbf2ea;
+    color: #3f372e;
+    font-size: 26rpx;
+}
+
+.input-sm {
+    height: 80rpx;
+    margin-top: 16rpx;
+}
+
+.input-amount {
+    flex: 0 0 200rpx;
+    margin-right: 14rpx;
+    font-size: 30rpx;
+    font-weight: 600;
+}
+
+.btn-primary {
+    display: flex;
+    height: 84rpx;
+    margin-left: 14rpx;
+    padding: 0 32rpx;
+    align-items: center;
+    border-radius: 24rpx;
+    background: linear-gradient(135deg, #ff9a76, #f2794b);
+    box-shadow: 0 6rpx 16rpx rgba(242, 121, 75, 0.24);
+    color: #ffffff;
+    font-size: 26rpx;
+    font-weight: 600;
+    justify-content: center;
+}
+
+.btn-primary:active {
+    opacity: 0.85;
+}
+
+.btn-wide {
+    margin-left: 0;
+    margin-top: 20rpx;
+    flex: 1;
+}
+
+.chips {
+    display: flex;
+    margin-top: 16rpx;
+    flex-wrap: wrap;
+}
+
+.chip {
+    margin: 0 12rpx 12rpx 0;
+    padding: 12rpx 24rpx;
+    border-radius: 999rpx;
+    background: #faf2ea;
+    color: #7d6e60;
+    font-size: 24rpx;
+}
+
+.chip-active {
+    background: #fff1e9;
+    color: #ef7647;
+    font-weight: 600;
+}
+
+/* ---------- 列表 ---------- */
+.list {
+    margin-top: 6rpx;
+}
+
+.list-item {
+    display: flex;
+    align-items: center;
+    padding: 22rpx 0;
+    border-bottom: 2rpx solid #f6ebdf;
+}
+
+.list-item-last {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.li-body {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    flex-direction: column;
+}
+
+.li-title {
+    color: #3f372e;
+    font-size: 28rpx;
+    line-height: 1.45;
+}
+
+.li-sub {
+    margin-top: 6rpx;
+    color: #b6a496;
+    font-size: 22rpx;
+}
+
+.li-value {
+    margin-left: 16rpx;
+    color: #3f372e;
+    font-size: 30rpx;
+    font-weight: 600;
+}
+
+.li-done {
+    color: #cbbcb0;
+    text-decoration: line-through;
+}
+
+.li-del {
+    margin-left: 20rpx;
+    padding: 0 4rpx;
+    color: #d8c9bd;
+    font-size: 30rpx;
+    line-height: 1;
+}
+
+.check {
+    display: flex;
+    width: 40rpx;
+    height: 40rpx;
+    margin-right: 20rpx;
+    align-items: center;
+    border: 3rpx solid #e2c9b6;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 22rpx;
+    justify-content: center;
+}
+
+.check-on {
+    border-color: #6cbf88;
+    background: #6cbf88;
+}
+
+/* ---------- 空态 ---------- */
+.empty {
+    display: flex;
+    padding: 56rpx 0 40rpx;
+    align-items: center;
+    flex-direction: column;
+}
+
+.empty-icon {
+    color: #ebdccf;
+    font-size: 46rpx;
+    line-height: 1;
+}
+
+.empty-text {
+    margin-top: 16rpx;
+    color: #b6a496;
+    font-size: 24rpx;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.empty-hint {
+    margin-top: 8rpx;
+    color: #cfc0b2;
+    font-size: 22rpx;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.input-placeholder {
+    color: #cbbcb0;
+    font-weight: 400;
+}
+
+/* ---------- 提示条 ---------- */
+.tip {
+    margin-top: 18rpx;
+    color: #b6a496;
+    font-size: 21rpx;
+    line-height: 1.6;
+}

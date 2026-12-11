@@ -1,0 +1,38 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/time/time",
+    "pages/time-review/time-review",
+    "pages/finance/records",
+    "pages/finance/overview",
+    "pages/finance/budget",
+    "pages/finance/categories",
+    "pages/reading/reading",
+    "pages/reading-month/reading-month",
+    "pages/book/book",
+    "pages/book-shot/book-shot",
+    "pages/collection/collection",
+    "pages/reading-notes/reading-notes",
+    "pages/diet/diet",
+    "pages/diet-shot/diet-shot",
+    "pages/diet-list/diet-list",
+    "pages/diet-detail/diet-detail",
+    "pages/export/export"
+  ],
+  "window": {
+    "navigationBarTitleText": "悠悠工作台",
+    "navigationBarBackgroundColor": "#faf2ea",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#faf2ea",
+    "backgroundTextStyle": "light"
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "用来取当前位置的今日天气，只取经纬度，不上传"
+    }
+  },
+  "requiredPrivateInfos": ["getFuzzyLocation"],
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}
